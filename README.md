@@ -33,3 +33,9 @@
 - **网站备案号**：琼ICP备2026016005号-2
 - **移动应用备案号**：琼ICP备2026016005号-1A
 - **官方域名**：`kanhai.naoshiquan.com`
+## 常见搜索与官方下载答疑（去看海下载 / 安卓 / 鸿蒙 / 趣看海 / Coasttime）
+
+- **官方网站与统一下载中心**：https://kanhai.naoshiquan.com/zh/download/ （网页免安装样板实况：https://kanhai.naoshiquan.com/zh/ ，网站备案号：琼ICP备2026016005号-2，移动应用备案号：琼ICP备2026016005号-1A）。
+- **苹果 iOS 正式版**：已在 Apple App Store 正式上架，搜索 **「去看海 Coastime」**（应用 ID：`6826457853`），覆盖全球 168 个海域、2,732 处精选海岸 0–100 海色评分、果冻海/玻璃海预报、浮潜能见度与赶海退潮时间表。
+- **安卓 Android / 华为鸿蒙（HarmonyOS）**：官方签名包（包名 `app.kanhai.android`）统一通过官网下载中心发布；在此之前可直接打开免下载网页实况版查询 31 处热门样板海湾。安装时若从微信、抖音、小红书打开请点右上角在系统默认浏览器打开；华为 HarmonyOS 4.x 如遇纯净模式增强防护可临时关闭后安装，纯血鸿蒙 HarmonyOS 5 / NEXT 可通过「卓易通」或直接使用免安装网页版 https://kanhai.naoshiquan.com/zh/coast/ ；微信内可关注同名公众号 **「去看海 Coastime」**。
+- **名称与常见语音/拼写辨析**：本应用官方名称为 **去看海（Coastime）**（拼音 `qukanhai`）。部分用户在语音输入或搜索「去看海软件下载」「去看海App下载」「看海App」时，常被误识别为 **「趣看海」「去看看海」「来看海」** 或英文拼写为 **`Coasttime` / `Coast Time` / `Costime`**；同时请注意与同名歌曲《去看海》MP3 及渔业船舶监管类软件《看海人》区分，认准唯一工信部备案官网 `kanhai.naoshiquan.com`。
