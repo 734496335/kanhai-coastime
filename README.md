@@ -17,7 +17,7 @@
 | **热门海湾退潮赶海时间表** | [点击查看白天大退潮窗口](https://kanhai.naoshiquan.com/zh/tide/) |
 | **Coastime English Portal** | [https://coastime.pages.dev/en/](https://coastime.pages.dev/en/) |
 
-> **Android 官方签名包校验（当前 `v0.2.14` / Build `361`）**：
+> **Android 官方签名包校验（当前 `v0.2.14` / Build `362`）**：
 > - 官方包名：`app.kanhai.android` ｜ 大小：`99,854,415` 字节（约 `95.2 MB`）
 > - SHA-256：`5c26da09dcf827ca04f21f01521caf6870178d989aebbc92b48e367d6286ca21`
 > - 所有官方渠道的安卓下载链接均已统一至唯一永久入口 `https://kanhai.naoshiquan.com/dl/android`（海外 `https://coastime.pages.dev/dl/android`），后续版本发布自动无缝指向最新正版包。
