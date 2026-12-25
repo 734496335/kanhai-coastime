@@ -13,7 +13,7 @@
 | **Android 蒲公英备用入口** | [https://www.pgyer.com/qukanhai](https://www.pgyer.com/qukanhai) |
 | **Android 海外直链 / GitHub Releases** | [https://coastime.pages.dev/dl/android](https://coastime.pages.dev/dl/android) ｜ [GitHub Releases 官方签名包](https://github.com/734496335/kanhai-coastime/releases/latest) |
 | **Apple App Store（iPhone / iPad）** | [前往 App Store 下载「去看海 Coastime」](https://apps.apple.com/cn/app/id6826457853?pt=129671039&ct=github_readme&mt=8) |
-| **中国沿海开放样板湾 0–100 实况速报** | [点击查看每 6 小时更新实况](https://kanhai.naoshiquan.com/zh/reports/weekly-china-clarity/) |
+| **中国沿海开放样板湾 0–100 实况速报** | [点击查看每 2 小时最新实况](https://kanhai.naoshiquan.com/zh/reports/weekly-china-clarity/) |
 | **热门海湾退潮赶海时间表** | [点击查看白天大退潮窗口](https://kanhai.naoshiquan.com/zh/tide/) |
 | **Coastime English Portal** | [https://coastime.pages.dev/en/](https://coastime.pages.dev/en/) |
 
@@ -32,7 +32,7 @@
 - **提前 7 天逐时海色预报**：提前看清大雨放晴后 2–4 天泥沙沉淀回清的拐点，锁定每天正午前后黄金出片时段。
 - **同城背风选湾对比**：同一海滨城市，迎风湾与背风湾海色可能相差数十分；在同城榜单与两湾对比中挑出今日更清透的背风湾。
 - **白天大退潮赶海窗口**：区分北海全日潮与青岛/厦门/舟山半日潮，标出白天最低潮时段与转涨前 40 分钟撤离安全提醒。
-- **全球覆盖规模**：iOS 与 Android 应用同步覆盖全球 **168 个海域、2,732 处精选海岸**（三亚、万宁、陵水、深圳、惠州、北海、涠洲岛、厦门、平潭、舟山、青岛、威海、大连及海外热门海岛）；官网网页端免费开放 31 处样板海湾实时实况。
+- **全球覆盖规模**：iOS 与 Android 应用同步支持全球 **168 个海域、2,700+（2,732 处）精选海岸** 0–100 海色评分（三亚、万宁、陵水、深圳、惠州、北海、涠洲岛、厦门、平潭、舟山、青岛、威海、大连及海外热门海岛）；官网网页端全量开放 **2,732 处海岸检索**与 **134 处样板海湾每 2 小时最新实况评分**。
 
 ## 官方备案与正版核验
 
