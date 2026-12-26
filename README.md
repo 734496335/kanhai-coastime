@@ -8,8 +8,8 @@
 | :--- | :--- |
 | **去看海官方网站** | [https://kanhai.naoshiquan.com/zh/](https://kanhai.naoshiquan.com/zh/) |
 | **去看海 App 官方下载中心（双端统一入口）** | [https://kanhai.naoshiquan.com/zh/download/](https://kanhai.naoshiquan.com/zh/download/) |
-| **Android 安卓官方直装（统一永久主链）** | [https://kanhai.naoshiquan.com/dl/android](https://kanhai.naoshiquan.com/dl/android)（自动指向最新官方正式版，当前 `v0.2.14`） |
-| **Android 蓝奏云官方备用网盘** | [https://wwbdy.lanzn.com/itj7I4kn1tbe](https://wwbdy.lanzn.com/itj7I4kn1tbe)（提取码：**`8888`** ｜ 统一跳转：[kanhai.naoshiquan.com/dl/android-backup](https://kanhai.naoshiquan.com/dl/android-backup)） |
+| **Android 安卓官方直装（统一永久主链）** | [https://kanhai.naoshiquan.com/dl/android](https://kanhai.naoshiquan.com/dl/android)（自动指向最新官方正式版，当前 `v0.2.15`） |
+| **Android 蓝奏云官方备用直链** | [https://wwbdy.lanzn.com/iGxkE4kvs26h](https://wwbdy.lanzn.com/iGxkE4kvs26h)（提取码：**`8888`** ｜ 统一跳转：[kanhai.naoshiquan.com/dl/android-backup](https://kanhai.naoshiquan.com/dl/android-backup)） |
 | **Android 蒲公英备用入口** | [https://www.pgyer.com/qukanhai](https://www.pgyer.com/qukanhai) |
 | **Android 海外直链 / GitHub Releases** | [https://coastime.pages.dev/dl/android](https://coastime.pages.dev/dl/android) ｜ [GitHub Releases 官方签名包](https://github.com/734496335/kanhai-coastime/releases/latest) |
 | **Apple App Store（iPhone / iPad）** | [前往 App Store 下载「去看海 Coastime」](https://apps.apple.com/cn/app/id6826457853?pt=129671039&ct=github_readme&mt=8) |
@@ -17,9 +17,9 @@
 | **热门海湾退潮赶海时间表** | [点击查看白天大退潮窗口](https://kanhai.naoshiquan.com/zh/tide/) |
 | **Coastime English Portal** | [https://coastime.pages.dev/en/](https://coastime.pages.dev/en/) |
 
-> **Android 官方签名包校验（当前 `v0.2.14` / Build `362`）**：
-> - 官方包名：`app.kanhai.android` ｜ 大小：`99,854,415` 字节（约 `95.2 MB`）
-> - SHA-256：`5c26da09dcf827ca04f21f01521caf6870178d989aebbc92b48e367d6286ca21`
+> **Android 官方签名包校验（当前 `v0.2.15`）**：
+> - 官方包名：`app.kanhai.android` ｜ 大小：`99,875,199` 字节（约 `95.2 MB`）
+> - SHA-256：`51764f548b85d753d2f1aa471bbdcfe790d15c7c5f351d1cfa63d58377db81dc`
 > - 所有官方渠道的安卓下载链接均已统一至唯一永久入口 `https://kanhai.naoshiquan.com/dl/android`（海外 `https://coastime.pages.dev/dl/android`），后续版本发布自动无缝指向最新正版包。
 
 ## 核心功能一览
@@ -43,7 +43,7 @@
 
 ## 常见搜索与官方下载答疑（去看海下载 / 安卓 / 鸿蒙 / 趣看海 / Coasttime）
 
-- **官方网站与统一下载中心**：https://kanhai.naoshiquan.com/zh/download/ （统一安卓直链：https://kanhai.naoshiquan.com/dl/android ，蓝奏云备用网盘：https://wwbdy.lanzn.com/itj7I4kn1tbe 提取码 `8888`，网页免安装样板实况：https://kanhai.naoshiquan.com/zh/ ，网站备案号：琼ICP备2026016005号-2，移动应用备案号：琼ICP备2026016005号-1A）。
+- **官方网站与统一下载中心**：https://kanhai.naoshiquan.com/zh/download/ （统一安卓直链：https://kanhai.naoshiquan.com/dl/android ，蓝奏云备用直链：https://wwbdy.lanzn.com/iGxkE4kvs26h 提取码 `8888`，网页免安装样板实况：https://kanhai.naoshiquan.com/zh/ ，网站备案号：琼ICP备2026016005号-2，移动应用备案号：琼ICP备2026016005号-1A）。
 - **苹果 iOS 正式版**：已在 Apple App Store 正式上架，搜索 **「去看海 Coastime」**（应用 ID：`6826457853`），覆盖全球 168 个海域、2,732 处精选海岸 0–100 海色评分、果冻海/玻璃海预报、浮潜能见度与赶海退潮时间表。
-- **安卓 Android / 华为鸿蒙（HarmonyOS）**：官方正式签名包（包名 `app.kanhai.android`）已通过官网统一永久主链与蓝奏云官方备用网盘开放直装；安装时若从微信、抖音、小红书打开请点右上角在系统默认浏览器打开；华为 HarmonyOS 4.x 如遇纯净模式增强防护可临时关闭后安装，纯血鸿蒙 HarmonyOS 5 / NEXT 可通过「卓易通」或直接使用免安装网页版 https://kanhai.naoshiquan.com/zh/coast/ ；微信内可关注同名公众号 **「去看海 Coastime」**。
+- **安卓 Android / 华为鸿蒙（HarmonyOS）**：官方正式签名包（包名 `app.kanhai.android`）已通过官网统一永久主链与蓝奏云官方备用直链开放直装；安装时若从微信、抖音、小红书打开请点右上角在系统默认浏览器打开；华为 HarmonyOS 4.x 如遇纯净模式增强防护可临时关闭后安装，纯血鸿蒙 HarmonyOS 5 / NEXT 可通过「卓易通」或直接使用免安装网页版 https://kanhai.naoshiquan.com/zh/coast/ ；微信内可关注同名公众号 **「去看海 Coastime」**。
 - **名称与常见语音/拼写辨析**：本应用官方名称为 **去看海（Coastime）**（拼音 `qukanhai`）。部分用户在语音输入或搜索「去看海软件下载」「去看海App下载」「看海App」时，常被误识别为 **「趣看海」「去看看海」「来看海」** 或英文拼写为 **`Coasttime` / `Coast Time` / `Costime`**；同时请注意与同名歌曲《去看海》MP3 及渔业船舶监管类软件《看海人》区分，认准唯一工信部备案官网 `kanhai.naoshiquan.com`。
